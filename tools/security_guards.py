@@ -91,6 +91,7 @@ ALLOWED_PERMISSIONS = {
     "Bash(bun run .agents/skills/itnavi-search/cli/src/cli.ts:*)",
     "Bash(bun run .agents/skills/itviec-search/cli/src/cli.ts:*)",
     "Bash(bun run .agents/skills/joboko-search/cli/src/cli.ts:*)",
+    "Bash(bun run .agents/skills/glints-search/cli/src/cli.ts:*)",
     "Bash(bun run .agents/skills/remoteok-search/cli/src/cli.ts:*)",
     "Bash(bun run .agents/skills/topcv-search/cli/src/cli.ts:*)",
     "Bash(bun run .agents/skills/topdev-search/cli/src/cli.ts:*)",
