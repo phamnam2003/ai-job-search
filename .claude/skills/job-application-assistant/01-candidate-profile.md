@@ -1,5 +1,5 @@
 ---
-framework_version: 1.1.1
+framework_version: 1.2.0
 ---
 
 # Candidate Profile
@@ -66,6 +66,14 @@ framework_version: 1.1.1
   The floor is duplicated in CLAUDE.md's deal-breakers and in `04-job-evaluation.md`'s Life
   situation alignment. Change all three together: two floors that disagree make `/scrape` and
   `/rank` enforce different bars, silently.
+
+### Work authorization
+<!-- One entry per country you apply in, always naming the country, entries separated by "; ".
+"Denmark: citizen, no sponsorship needed" skips the Eligibility Gate for postings in Denmark only.
+Otherwise give your permit and your answer to "Will you now or in the future require visa sponsorship?",
+for example "United Kingdom: Graduate visa until 2027-06, requires sponsorship". Read by the Eligibility
+Gate in 04-job-evaluation.md; /setup asks. -->
+- **Work authorization:** Vietnam: citizen, no sponsorship needed; EU/EEA countries, United Kingdom, Switzerland, Singapore, Australia: no permit, requires sponsorship
 
 ### Languages
 <!-- Every language you can work in professionally, with your honest level. Used by the
